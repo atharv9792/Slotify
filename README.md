@@ -1,16 +1,79 @@
-# React + Vite
+# Slotify – Smart Parking Reservation & Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Slotify is a web-based smart parking reservation system designed to help users find parking locations, view available parking slots, and reserve parking spaces in advance.
 
-Currently, two official plugins are available:
+The project aims to simplify parking management by providing a centralized platform for customers and administrators.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Problem Statement
 
-## React Compiler
+Finding available parking in busy areas can waste time and fuel. Traditional parking systems often lack real-time availability and convenient reservation facilities.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Slotify aims to address this problem through a time-based parking reservation and management platform.
 
-## Expanding the ESLint configuration
+## Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Customer Module
+- View parking locations.
+- Explore parking slots.
+- Select parking date and time.
+- Reserve parking spaces.
+- View booking history.
+- Track booking status.
+
+### Admin Module
+- Admin dashboard.
+- Manage parking locations.
+- Manage parking slots.
+- View and monitor reservations.
+- Monitor parking availability.
+
+## Technology Stack
+
+**Frontend**
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap (planned)
+
+**Backend**
+- C#
+- ASP.NET Core Web API
+- ADO.NET
+
+**Database**
+- SQL Server (planned; final setup to be confirmed)
+
+**Tools**
+- Visual Studio
+- Visual Studio Code
+- Git and GitHub
+- Postman
+
+## Project Structure
+
+```text
+Slotify/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── ParkingCard.jsx
+│   │   └── SlotGrid.jsx
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Locations.jsx
+│   │   ├── Booking.jsx
+│   │   ├── MyBookings.jsx
+│   │   └── Dashboard.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── package.json
+└── README.md
+```
+
+## Project Objective
+
+To develop a practical parking reservation and management application that provides a convenient booking experience for users and efficient parking management for administrators.
