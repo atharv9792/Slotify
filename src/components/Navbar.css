@@ -1,0 +1,47 @@
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 7%;
+  background: #111827;
+  color: white;
+}
+
+.navbar-logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #a78bfa;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.navbar-actions button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.login-btn {
+  background: transparent;
+  color: white;
+}
+
+.signup-btn {
+  background: #7c3aed;
+  color: white;
+}

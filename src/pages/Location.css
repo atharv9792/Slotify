@@ -1,0 +1,102 @@
+.locations-page {
+  min-height: 90vh;
+  padding: 60px 8%;
+  background: #f8f7ff;
+}
+
+.locations-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.locations-header p {
+  color: #7c3aed;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.locations-header h1 {
+  color: #111827;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.locations-header span {
+  color: #64748b;
+}
+
+.locations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.parking-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.parking-card-image {
+  height: 150px;
+  background: #ede9fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7c3aed;
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.parking-card-content {
+  padding: 22px;
+}
+
+.parking-card-content h2 {
+  font-size: 20px;
+  color: #111827;
+}
+
+.parking-card-content p {
+  color: #64748b;
+  margin: 10px 0 20px;
+}
+
+.parking-card-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.parking-card-details span:first-child {
+  color: #7c3aed;
+  font-weight: bold;
+}
+
+.parking-card-details span:last-child {
+  color: #16a34a;
+}
+
+.parking-card-content button {
+  width: 100%;
+  padding: 12px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.view-slots-btn {
+  display: block;
+  text-align: center;
+  width: 100%;
+  padding: 12px 0;
+  background: #7c3aed;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  box-sizing: border-box;
+}

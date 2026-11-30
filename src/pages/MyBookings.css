@@ -1,0 +1,97 @@
+.my-bookings-page {
+  min-height: 90vh;
+  padding: 60px 8%;
+  background: #f8f7ff;
+}
+
+.my-bookings-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.my-bookings-header p {
+  color: #7c3aed;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.my-bookings-header h1 {
+  font-size: 36px;
+  color: #111827;
+  margin: 12px 0;
+}
+
+.my-bookings-header span {
+  color: #64748b;
+}
+
+.bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.booking-history-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.booking-history-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.booking-history-top p {
+  color: #64748b;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.booking-history-top h3 {
+  color: #111827;
+}
+
+.booking-status {
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.booking-status.confirmed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.booking-status.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.booking-history-details {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding-top: 22px;
+}
+
+.booking-history-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.booking-history-details span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.booking-history-details strong {
+  color: #111827;
+  font-size: 14px;
+}
